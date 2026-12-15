@@ -1,0 +1,13 @@
+# Large model weight downloaded separately
+ADAPT/model/svdkl_pcaInput_weights.pt
+
+# Local Python environment
+.venv/
+venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Generated application outputs
+outputs/
