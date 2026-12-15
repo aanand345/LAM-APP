@@ -2,6 +2,40 @@
 setlocal
 cd /d "%~dp0"
 
+REM ============================================================
+REM Download the LAM model weights when they are not installed
+REM ============================================================
+
+set "WEIGHTS_DIR=%~dp0ADAPT\model"
+set "WEIGHTS_FILE=%WEIGHTS_DIR%\svdkl_pcaInput_weights.pt"
+set "WEIGHTS_TEMP=%WEIGHTS_FILE%.download"
+set "WEIGHTS_URL=https://github.com/aanand345/LAM-APP/releases/download/v1.0.0/svdkl_pcaInput_weights.pt"
+
+if not exist "%WEIGHTS_DIR%" mkdir "%WEIGHTS_DIR%"
+
+if not exist "%WEIGHTS_FILE%" (
+    echo.
+    echo Downloading LAM model weights...
+    echo This may take several minutes.
+    
+    powershell -NoProfile -ExecutionPolicy Bypass -Command ^
+        "$ProgressPreference='SilentlyContinue'; Invoke-WebRequest -Uri '%WEIGHTS_URL%' -OutFile '%WEIGHTS_TEMP%'"
+
+    if errorlevel 1 (
+        echo.
+        echo ERROR: The model weights could not be downloaded.
+        if exist "%WEIGHTS_TEMP%" del "%WEIGHTS_TEMP%"
+        pause
+        exit /b 1
+    )
+
+    move /Y "%WEIGHTS_TEMP%" "%WEIGHTS_FILE%" >nul
+
+    echo Model weights downloaded successfully.
+) else (
+    echo Model weights are already installed.
+)
+
 echo.
 echo LAM Airfoil Designer - first-time setup
 echo ========================================
