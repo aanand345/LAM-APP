@@ -1,0 +1,19 @@
+{
+  "airfoils": [
+    {
+      "name": "Example Airfoil",
+      "coordinates": [
+        {"surface": "upper", "x_c": 0.0, "z_c": 0.0},
+        {"surface": "upper", "x_c": 0.25, "z_c": 0.05},
+        {"surface": "upper", "x_c": 0.5, "z_c": 0.04},
+        {"surface": "upper", "x_c": 0.75, "z_c": 0.02},
+        {"surface": "upper", "x_c": 1.0, "z_c": 0.0},
+        {"surface": "lower", "x_c": 0.0, "z_c": 0.0},
+        {"surface": "lower", "x_c": 0.25, "z_c": -0.04},
+        {"surface": "lower", "x_c": 0.5, "z_c": -0.03},
+        {"surface": "lower", "x_c": 0.75, "z_c": -0.015},
+        {"surface": "lower", "x_c": 1.0, "z_c": 0.0}
+      ]
+    }
+  ]
+}

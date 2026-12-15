@@ -1,0 +1,12 @@
+cst_modeling3d==0.2.7
+gpytorch==1.15.2
+gradio==5.49.1
+fastapi==0.119.0
+matplotlib>=3.8
+numpy<2
+pandas>=1.5,<3
+pyro-ppl>=1.9
+scikit-learn>=1.4
+scipy>=1.11
+tqdm>=4.66
+pywebview>=5.0,<7

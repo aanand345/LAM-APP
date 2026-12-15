@@ -1,0 +1,11 @@
+airfoil,surface,x_c,z_c
+Example Airfoil,upper,0.0,0.0
+Example Airfoil,upper,0.25,0.05
+Example Airfoil,upper,0.5,0.04
+Example Airfoil,upper,0.75,0.02
+Example Airfoil,upper,1.0,0.0
+Example Airfoil,lower,0.0,0.0
+Example Airfoil,lower,0.25,-0.04
+Example Airfoil,lower,0.5,-0.03
+Example Airfoil,lower,0.75,-0.015
+Example Airfoil,lower,1.0,0.0

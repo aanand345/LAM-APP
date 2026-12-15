@@ -1,0 +1,19 @@
+{
+  "conditions": [
+    {
+      "condition": "1",
+      "pressure_data": [
+        {"surface": "upper", "x_c": 0.00, "cp": -0.40},
+        {"surface": "upper", "x_c": 0.25, "cp": -0.85},
+        {"surface": "upper", "x_c": 0.50, "cp": -0.55},
+        {"surface": "upper", "x_c": 0.75, "cp": -0.25},
+        {"surface": "upper", "x_c": 1.00, "cp": 0.00},
+        {"surface": "lower", "x_c": 0.00, "cp": -0.40},
+        {"surface": "lower", "x_c": 0.25, "cp": 0.20},
+        {"surface": "lower", "x_c": 0.50, "cp": 0.12},
+        {"surface": "lower", "x_c": 0.75, "cp": 0.05},
+        {"surface": "lower", "x_c": 1.00, "cp": 0.00}
+      ]
+    }
+  ]
+}

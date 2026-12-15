@@ -1,0 +1,11 @@
+condition,surface,x_c,cp
+1,upper,0.00,-0.40
+1,upper,0.25,-0.85
+1,upper,0.50,-0.55
+1,upper,0.75,-0.25
+1,upper,1.00,0.00
+1,lower,0.00,-0.40
+1,lower,0.25,0.20
+1,lower,0.50,0.12
+1,lower,0.75,0.05
+1,lower,1.00,0.00
